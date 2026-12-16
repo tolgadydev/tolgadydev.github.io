@@ -133,6 +133,8 @@ h3 { font-size: 1.35rem; font-weight: 600; }
 .goals strong { font-weight: 600; color: var(--ink); }
 
 .contact p { max-width: 46ch; font-size: 1.2rem; color: var(--soft); }
+.contact .mail { margin-top: 1.25rem; font-size: 1rem; }
+.mail span { color: var(--ink); user-select: all; }
 footer { padding: 1.5rem 0 2.5rem; font-size: 0.95rem; color: var(--soft); }
 
 @media (min-width: 721px) {
