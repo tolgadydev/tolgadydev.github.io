@@ -107,7 +107,11 @@ h3 { font-size: 1.35rem; font-weight: 600; }
 .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
 .tags li { padding: 0.2rem 0.75rem; border: 1px solid var(--line); border-radius: 99px; font-size: 0.88rem; color: var(--soft); }
 .tags .key { border-color: color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent); font-weight: 600; }
-.play { display: inline-block; margin-top: 1.5rem; padding: 0.65rem 1.25rem; border-radius: 8px; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.repo { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.6rem 1.1rem; border: 1.5px solid color-mix(in srgb, var(--accent) 60%, transparent); border-radius: 8px; color: var(--accent); font-weight: 600; text-decoration: none; }
+.repo:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+.project .repo svg { width: 20px; height: 20px; stroke: none; }
+.play { display: inline-flex; align-items: center; padding: 0.65rem 1.25rem; border-radius: 8px; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; }
 .play:hover { background: color-mix(in srgb, var(--accent) 75%, #fff); color: var(--bg); }
 
 .about p { font-size: 1.125rem; line-height: 1.75; color: var(--soft); text-wrap: wrap; }
